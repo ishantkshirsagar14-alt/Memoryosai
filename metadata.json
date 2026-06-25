@@ -1,0 +1,6 @@
+{
+  "name": "MemoryOS AI",
+  "description": "A production-ready full-stack AI-powered personal knowledge operating system to save notes, bookmarks, PDFs, and chat with your context.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
