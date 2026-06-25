@@ -185,36 +185,6 @@ Shows
 
 ---
 
-# 📂 Folder Structure
-
-```text
-MemoryOS-AI
-│
-├── client
-│   ├── src
-│   │   ├── components
-│   │   ├── pages
-│   │   ├── layouts
-│   │   ├── hooks
-│   │   ├── context
-│   │   ├── services
-│   │   ├── utils
-│   │   └── assets
-│
-├── server
-│   ├── config
-│   ├── controllers
-│   ├── middleware
-│   ├── models
-│   ├── routes
-│   ├── services
-│   ├── utils
-│   └── uploads
-│
-└── README.md
-```
-
----
 
 # 🔑 Environment Variables
 
@@ -229,12 +199,7 @@ JWT_SECRET=
 
 GEMINI_API_KEY=
 
-CLOUDINARY_CLOUD_NAME=
 
-CLOUDINARY_API_KEY=
-
-CLOUDINARY_API_SECRET=
-```
 
 ## Client
 
